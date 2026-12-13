@@ -307,6 +307,7 @@ mark{background:transparent;color:inherit;box-shadow:inset 0 -.5em 0 color-mix(i
 .gsw button{white-space:nowrap}
 @media(max-width:980px){.gsw{display:flex;width:100%;order:2}.gsw button{flex:1 1 0;padding:8px 0;min-width:0;text-align:center}}
 @media(max-width:420px){.gsw button{font-size:.82rem}}
+.grid{grid-template-columns:260px minmax(0,1fr)}@media (max-width:1020px){.grid{grid-template-columns:minmax(0,1fr)}}.nav .in{flex-wrap:wrap;overflow:visible;justify-content:center;gap:2px;max-width:1500px;padding-inline:6px}.nav a{padding:9px 7px;font-size:.86rem;white-space:nowrap}.nav a.nv-leo,.nav a.nv-thi{margin-right:4px}@media (max-width:560px){.nav .in{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding-block:6px}.nav a{text-align:center;font-size:.8rem;padding:8px 2px;border:1px solid var(--line);border-radius:8px;margin:0;overflow:hidden;text-overflow:ellipsis}.nav a i{display:none}}
 .prc{padding:18px;display:flex;flex-direction:column;gap:8px}
 .prc h3{margin:0;font-size:1.05rem}.prc p{margin:0;color:var(--muted);font-size:.88rem}
 .prc .pill{align-self:flex-start;background:var(--soft);border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:700}
@@ -652,10 +653,10 @@ section:fullscreen,section:-webkit-full-screen{overflow:auto;padding:12px;box-si
   <a class="logo" href="#top" aria-label="Gia sư Online"><b>GS</b><span>Gia sư Online<small>Lớp 4 · 5 · 6 · 7 · 8 · 9 · Kết nối tri thức</small></span></a>
   <div class="gsw" role="group" aria-label="Chọn lớp"><button type="button" data-g="4" aria-pressed="false">Lớp 4</button><button type="button" data-g="5" aria-pressed="false">Lớp 5</button><button type="button" data-g="6" aria-pressed="false">Lớp 6</button><button type="button" data-g="7" aria-pressed="true">Lớp 7</button><button type="button" data-g="8" aria-pressed="false">Lớp 8</button><button type="button" data-g="9" aria-pressed="false">Lớp 9</button></div>
   <label class="search"><input id="q" type="search" placeholder="Tìm bài hoặc từ khóa: tỉ lệ thức, quang hợp…" aria-label="Tìm bài học"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></label>
-  <a class="cta" href="#lich">Lịch ôn 8 tuần</a>
+  
 </div></header>
 <nav class="nav" aria-label="Menu chính"><div class="in">
-  <a class="nv-leo" href="#olympia">🏔️ Leo núi<i>MỚI</i></a><a class="nv-thi" href="#phong-thi-cn">🏆 Phòng thi chính thức</a><a href="#mon-hoc">Môn học</a><a href="#cay">Cây kiến thức</a><a href="#de-thi">Tạo đề thi</a><a href="#cuoi-ky">Đề cuối kì I, II</a><a href="#do-vui">🎩 Triệu phú IQ</a><a href="#rung-chuong">🔔 Rung chuông vàng</a><a href="#hoi-thoai">💬 Hội thoại Anh 7</a><a href="#van-mau">📚 Văn mẫu</a><a href="#phong-thi">Làm đề mẫu</a><a href="#lich">Lịch ôn 8 tuần</a><a href="#huong-dan">Hướng dẫn ôn tập</a></div></nav>
+  <a class="nv-leo" href="#olympia">🏔️ Leo núi<i>MỚI</i></a><a class="nv-thi" href="#phong-thi-cn">🏆 Phòng thi</a><a href="#mon-hoc">Môn học</a><a href="#cay">Cây kiến thức</a><a href="#de-thi">Tạo đề thi</a><a href="#cuoi-ky">Đề cuối kì</a><a href="#do-vui">🎩 Triệu phú IQ</a><a href="#rung-chuong">🔔 Rung chuông</a><a href="#hoi-thoai">💬 Hội thoại Anh</a><a href="#van-mau">📚 Văn mẫu</a><a href="#phong-thi">Làm đề mẫu</a><a href="#huong-dan">Hướng dẫn</a></div></nav>
 
 <div class="hero" id="top"><div class="in grid">
   <aside class="card cats" aria-label="Các môn học">
@@ -664,7 +665,7 @@ section:fullscreen,section:-webkit-full-screen{overflow:auto;padding:12px;box-si
     <button type="button" data-s="van" class="s-van"><i></i>Ngữ văn 7<small id="c-van"></small></button>
     <button type="button" data-s="anh" class="s-anh"><i></i>Tiếng Anh 7<small id="c-anh"></small></button>
     <button type="button" data-s="khtn" class="s-khtn"><i></i>Khoa học tự nhiên 7<small id="c-khtn"></small></button>
-    <button type="button" data-s="lich" style="--c:var(--brand-ink)"><i></i>Lịch ôn tập 8 tuần</button>
+    <button type="button" hidden data-s="lich" style="--c:var(--brand-ink)"><i></i>Lịch ôn tập 8 tuần</button>
   </aside>
 
   <div class="card slider" id="slider" aria-roledescription="carousel" aria-label="Giới thiệu">
@@ -672,10 +673,7 @@ section:fullscreen,section:-webkit-full-screen{overflow:auto;padding:12px;box-si
       <div><h3>Ôn tập cả năm lớp 7, bám sát từng bài trong sách</h3><p id="s1p"></p><button class="go" type="button" data-go="cay">Xem cây kiến thức</button></div>
       <svg viewBox="0 0 300 220" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M40 110H90M90 110V50H150M90 110V110H150M90 110V170H150M150 50H200M150 110H200M150 170H200M200 50V30H260M200 50V70H260M200 110H260M200 170H260" opacity=".7"/><g fill="#fff"><rect x="12" y="92" width="40" height="36" rx="8"/><rect x="144" y="38" width="30" height="24" rx="6" opacity=".9"/><rect x="144" y="98" width="30" height="24" rx="6" opacity=".9"/><rect x="144" y="158" width="30" height="24" rx="6" opacity=".9"/><rect x="258" y="22" width="30" height="16" rx="5" opacity=".7"/><rect x="258" y="62" width="30" height="16" rx="5" opacity=".7"/><rect x="258" y="102" width="30" height="16" rx="5" opacity=".7"/><rect x="258" y="162" width="30" height="16" rx="5" opacity=".7"/></g></svg>
     </div>
-    <div class="slide s2">
-      <div><h3>Lịch ôn 8 tuần cho cả bốn môn</h3><p>Mỗi tuần một trọng tâm rõ ràng, từ số và phép tính đến đề tổng hợp cuối cùng.</p><button class="go" type="button" data-go="lich">Xem lịch ôn</button></div>
-      <svg viewBox="0 0 300 220" aria-hidden="true"><g fill="#fff"><rect x="20" y="20" width="62" height="86" rx="10" opacity=".95"/><rect x="92" y="20" width="62" height="86" rx="10" opacity=".8"/><rect x="164" y="20" width="62" height="86" rx="10" opacity=".65"/><rect x="236" y="20" width="44" height="86" rx="10" opacity=".5"/><rect x="20" y="116" width="62" height="86" rx="10" opacity=".5"/><rect x="92" y="116" width="62" height="86" rx="10" opacity=".65"/><rect x="164" y="116" width="62" height="86" rx="10" opacity=".8"/><rect x="236" y="116" width="44" height="86" rx="10" opacity=".95"/></g><g fill="#c4590a" font-family="sans-serif" font-weight="700" font-size="22" text-anchor="middle"><text x="51" y="70">T1</text><text x="123" y="70">T2</text><text x="195" y="70">T3</text><text x="258" y="70">T4</text><text x="51" y="166">T5</text><text x="123" y="166">T6</text><text x="195" y="166">T7</text><text x="258" y="166">T8</text></g></svg>
-    </div>
+    
     <div class="slide s3">
       <div><h3>Mỗi bài có lý thuyết ngắn và ví dụ có lời giải</h3><p>Đọc phần cần nhớ, rồi xem từng bước giải của các ví dụ dễ hiểu trước khi tự luyện.</p><button class="go" type="button" data-go="mon-hoc">Chọn môn học</button></div>
       <svg viewBox="0 0 300 220" aria-hidden="true"><g><rect x="30" y="20" width="240" height="76" rx="12" fill="#fff" opacity=".95"/><rect x="30" y="112" width="240" height="88" rx="12" fill="#fff" opacity=".8"/></g><g fill="#33406a" opacity=".85"><rect x="50" y="38" width="90" height="10" rx="5"/><rect x="50" y="58" width="190" height="8" rx="4" opacity=".6"/><rect x="50" y="74" width="150" height="8" rx="4" opacity=".6"/><rect x="50" y="130" width="110" height="10" rx="5"/><rect x="50" y="150" width="190" height="8" rx="4" opacity=".6"/><rect x="50" y="166" width="120" height="8" rx="4" opacity=".6"/></g></svg>
@@ -683,7 +681,7 @@ section:fullscreen,section:-webkit-full-screen{overflow:auto;padding:12px;box-si
     <div class="dots" id="dots"></div>
   </div>
 
-  <aside class="card week" aria-label="Lịch ôn tập">
+  <aside class="card week" hidden aria-label="Lịch ôn tập">
     <h2>Lịch ôn 8 tuần</h2>
     <ol id="weekMini"></ol>
     <a href="#lich">Xem chi tiết</a>
@@ -835,7 +833,7 @@ section:fullscreen,section:-webkit-full-screen{overflow:auto;padding:12px;box-si
   <div id="room"></div>
 </div></section>
 
-<section id="lich"><div class="in">
+<section id="lich" hidden><div class="in">
   <h2 class="h">Lịch ôn tập gợi ý trong 8 tuần</h2>
   <p class="sub">Làm bài trước khi xem đáp án. Với câu tự luận, hãy trình bày lập luận, phép tính hoặc dẫn chứng rõ ràng.</p>
   <div class="card tbl"><table><thead><tr><th>Tuần</th><th>Trọng tâm</th><th>Việc cần hoàn thành</th></tr></thead><tbody id="weeks"></tbody></table></div>
@@ -872,7 +870,7 @@ clearInterval(tmr);clearInterval(tm);
   D.forEach(function(s){var b=document.createElement("button");b.type="button";b.dataset.s=s.id;b.className="s-"+s.id;b.innerHTML="<i></i>"+s.name.replace(" (Global Success)","")+'<small id="c-'+s.id+'"></small>';_cats.appendChild(b)});
   var _lb=document.createElement("button");_lb.type="button";_lb.dataset.s="lich";_lb.style.setProperty("--c","var(--brand-ink)");_lb.innerHTML="<i></i>Lịch ôn tập 8 tuần";_cats.appendChild(_lb);
   document.getElementById("n-mon").textContent=D.length;
-  document.querySelector(".s1 h3").textContent=G.s1h;document.querySelector(".s2 h3").textContent=G.s2h;
+  document.querySelector(".s1 h3").textContent=G.s1h;
   document.querySelector("#gioi-thieu h2").textContent=G.intro;document.getElementById("q").placeholder=G.ph;
   document.getElementById("upSubj").innerHTML=G.subjs.concat(["Môn khác"]).map(function(x){return "<option>"+x+"</option>"}).join("");
 
